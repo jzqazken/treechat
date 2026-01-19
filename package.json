@@ -2,8 +2,8 @@
   "name": "treechat",
   "displayName": "Treechat",
   "version": "0.0.1",
-  "description": "Provides structure",
-  "author": "who?",
+  "description": "Organize ChatGPT conversations visually with a flexible and intuitive tree-style sidebar.",
+  "author": "",
   "scripts": {
     "dev": "plasmo dev",
     "build": "plasmo build",
@@ -32,7 +32,8 @@
   },
   "manifest": {
     "host_permissions": [
-      "https://*/*"
+      "https://chatgpt.com/*",
+      "https://chat.openai.com/*"
     ]
   }
 }
